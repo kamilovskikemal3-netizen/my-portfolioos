@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>İyi Ki Doğdun!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="photo-bg">
+        <div class="moving-photo" id="p1" style="background-image: url('l.jpg');"></div>
+        <div class="moving-photo" id="p2" style="background-image: url('p.jpg');"></div>
+        <div class="moving-photo" id="p3" style="background-image: url('o.jpg');"></div>
+        <div class="moving-photo" id="p4" style="background-image: url('a.jpg');"></div>
+    </div>
+
+    <div class="container">
+        <div id="start-content" class="card">
+            <h1>İyi ki Doğdun AKRABAM 🎂</h1>
+            <p>inshalla hep beraber kabilecek (cucesiz) daha nice seneler gururuz
+                pickolar tutasin bu yasinda em kompluk yapasin 
+            </p>
+            <button onclick="surprizYap()">Kompluk icin bas </button>
+        </div>
+
+        <div id="video-container" class="hidden">
+            <video id="birthday-video" playsinline controls>
+                <source src="s.MOV" type="video/mp4">
+            </video>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

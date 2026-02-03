@@ -1,0 +1,68 @@
+body, html {
+    margin: 0; padding: 0;
+    width: 100%; height: 100%;
+    overflow: hidden;
+    font-family: 'Segoe UI', sans-serif;
+    background: #fbc2eb; /* Tatlı bir pembe tonu */
+}
+
+/* Arka Plan Fotoğraf Ayarları */
+#photo-bg {
+    position: fixed;
+    width: 100%; height: 100%;
+    z-index: 0;
+}
+
+.moving-photo {
+    position: absolute;
+    width: 120px; height: 120px; /* Kare boyut */
+    background-size: cover;
+    background-position: center;
+    border: 5px solid white; /* Polaroid çerçeve */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    border-radius: 10px;
+}
+
+/* Her Fotoğraf Farklı Yerde Başlasın ve Farklı Yöne Gitsin */
+#p1 { top: 10%; left: 10%; animation: float1 8s infinite alternate ease-in-out; }
+#p2 { top: 15%; right: 10%; animation: float2 10s infinite alternate ease-in-out; }
+#p3 { bottom: 20%; left: 15%; animation: float3 9s infinite alternate ease-in-out; }
+#p4 { bottom: 15%; right: 15%; animation: float4 11s infinite alternate ease-in-out; }
+
+/* Animasyonlar: Aşağı-Yukarı, Sağa-Sola Hareket */
+@keyframes float1 { 0% { transform: translate(0,0) rotate(5deg); } 100% { transform: translate(20px, 40px) rotate(-5deg); } }
+@keyframes float2 { 0% { transform: translate(0,0) rotate(-10deg); } 100% { transform: translate(-30px, 30px) rotate(10deg); } }
+@keyframes float3 { 0% { transform: translate(0,0) rotate(0deg); } 100% { transform: translate(40px, -20px) rotate(15deg); } }
+@keyframes float4 { 0% { transform: translate(0,0) rotate(8deg); } 100% { transform: translate(-20px, -40px) rotate(-8deg); } }
+
+.container {
+    position: relative;
+    z-index: 2;
+    display: flex; justify-content: center; align-items: center;
+    height: 100vh; padding: 20px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    backdrop-filter: blur(5px);
+}
+
+h1 { color: #ff6b6b; font-size: 24px; }
+
+button {
+    background: #ff6b6b; color: white; border: none;
+    padding: 12px 24px; border-radius: 25px;
+    font-size: 18px; font-weight: bold; cursor: pointer;
+}
+
+.hidden { display: none !important; }
+
+#video-container video {
+    width: 100%; max-width: 600px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
